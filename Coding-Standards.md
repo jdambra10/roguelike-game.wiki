@@ -59,12 +59,11 @@ All local variables should have a preceding underscore to help differentiate loc
 var _hp = 10
 ```
 
-# Code Layout
+# Programming Conventions
 ## Variables
 - When referencing a local variable, since they should have a preceding underscore, it is not necessary to reference them with `self.`.
 - While it is possible to reference a static variable before the line where it is instantiated, this is bad practice. Static variables should always be instantiated prior to any references to them.
 
-# Programming Conventions
 ## Usage of Semicolons
 While the usage of semicolons to end a line of code is not required, they should be always be added as this is good practice and the usage of semicolons is required by many other languages.
 
