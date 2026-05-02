@@ -1,0 +1,1 @@
+This page serves to describe the coding standards for work within this project.
